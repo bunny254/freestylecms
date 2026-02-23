@@ -1,0 +1,15 @@
+{
+  "title": "Oakwood Manor",
+  "category": "Classic Estate",
+  "location": "Greenwich, CT",
+  "description": "Timeless colonial estate with contemporary amenities, featuring a grand entrance, formal gardens, and carriage house.",
+  "image": "oakwood-manor",
+  "stats": {
+    "sqft": "8,200",
+    "beds": "6",
+    "baths": "7",
+    "year": "2022"
+  },
+  "featured": true,
+  "order": 2
+}

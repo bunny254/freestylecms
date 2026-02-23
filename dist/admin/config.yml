@@ -1,0 +1,163 @@
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    create: 'Create {{collection}} "{{slug}}"'
+    update: 'Update {{collection}} "{{slug}}"'
+    delete: 'Delete {{collection}} "{{slug}}"'
+    uploadMedia: '[skip ci] Upload "{{path}}"'
+    deleteMedia: '[skip ci] Delete "{{path}}"'
+
+# Enable editorial workflow for drafts
+publish_mode: editorial_workflow
+
+# Media folder configuration
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+# Site URL (update this after deployment)
+site_url: https://2i7idxunzqe6k.ok.kimi.link
+display_url: https://2i7idxunzqe6k.ok.kimi.link
+logo_url: https://2i7idxunzqe6k.ok.kimi.link/favicon.ico
+
+# Collections define the content types
+collections:
+  # Site Settings
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - name: "company"
+        label: "Company Info"
+        file: "src/config/company.json"
+        fields:
+          - { name: "name", label: "Company Name", widget: "string" }
+          - { name: "tagline", label: "Tagline", widget: "string" }
+          - { name: "description", label: "Description", widget: "text" }
+          - { name: "email", label: "Email", widget: "string" }
+          - { name: "phone", label: "Phone", widget: "string" }
+          - { name: "address", label: "Address", widget: "text" }
+          - { name: "founded", label: "Year Founded", widget: "string" }
+          - { name: "projectsCompleted", label: "Projects Completed", widget: "string" }
+          - { name: "happyClients", label: "Happy Clients", widget: "string" }
+          - { name: "awards", label: "Awards", widget: "string" }
+
+  # Hero Section
+  - name: "hero"
+    label: "Hero Section"
+    files:
+      - name: "hero"
+        label: "Hero Content"
+        file: "src/config/hero.json"
+        fields:
+          - { name: "headline", label: "Headline", widget: "string" }
+          - { name: "headlineHighlight", label: "Highlighted Text", widget: "string" }
+          - { name: "subheadline", label: "Subheadline", widget: "text" }
+          - { name: "ctaPrimary", label: "Primary Button", widget: "string" }
+          - { name: "ctaSecondary", label: "Secondary Button", widget: "string" }
+          - name: "stats"
+            label: "Stats"
+            widget: "list"
+            fields:
+              - { name: "value", label: "Value", widget: "string" }
+              - { name: "label", label: "Label", widget: "string" }
+
+  # Services
+  - name: "services"
+    label: "Services"
+    folder: "src/config/services"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { name: "title", label: "Service Title", widget: "string" }
+      - { name: "icon", label: "Icon Name", widget: "select", options: ["Home", "Building2", "Ruler", "FileCheck", "Palette", "Trees"] }
+      - { name: "description", label: "Description", widget: "text" }
+      - name: "features"
+        label: "Features"
+        widget: "list"
+        field: { name: "feature", label: "Feature", widget: "string" }
+      - { name: "order", label: "Display Order", widget: "number", value_type: "int", min: 1, max: 10 }
+
+  # Projects
+  - name: "projects"
+    label: "Projects"
+    folder: "src/config/projects"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { name: "title", label: "Project Title", widget: "string" }
+      - { name: "category", label: "Category", widget: "string" }
+      - { name: "location", label: "Location", widget: "string" }
+      - { name: "description", label: "Description", widget: "text" }
+      - { name: "image", label: "Image Filename", widget: "string", hint: "Just the filename without extension (e.g., 'horizon-residence')" }
+      - name: "stats"
+        label: "Project Stats"
+        widget: "object"
+        fields:
+          - { name: "sqft", label: "Square Feet", widget: "string" }
+          - { name: "beds", label: "Bedrooms", widget: "string" }
+          - { name: "baths", label: "Bathrooms", widget: "string" }
+          - { name: "year", label: "Year Completed", widget: "string" }
+      - { name: "featured", label: "Featured Project", widget: "boolean", default: false }
+      - { name: "order", label: "Display Order", widget: "number", value_type: "int", min: 1, max: 20 }
+
+  # About Section
+  - name: "about"
+    label: "About Section"
+    files:
+      - name: "about"
+        label: "About Content"
+        file: "src/config/about.json"
+        fields:
+          - { name: "title", label: "Title", widget: "string" }
+          - { name: "subtitle", label: "Subtitle", widget: "string" }
+          - { name: "description", label: "Description", widget: "text" }
+          - { name: "mission", label: "Mission", widget: "text" }
+          - { name: "vision", label: "Vision", widget: "text" }
+          - name: "values"
+            label: "Core Values"
+            widget: "list"
+            fields:
+              - { name: "title", label: "Value Title", widget: "string" }
+              - { name: "description", label: "Description", widget: "text" }
+          - name: "team"
+            label: "Team Members"
+            widget: "list"
+            fields:
+              - { name: "name", label: "Name", widget: "string" }
+              - { name: "role", label: "Role", widget: "string" }
+              - { name: "bio", label: "Bio", widget: "text" }
+
+  # Contact Section
+  - name: "contact"
+    label: "Contact Section"
+    files:
+      - name: "contact"
+        label: "Contact Content"
+        file: "src/config/contact.json"
+        fields:
+          - { name: "title", label: "Title", widget: "string" }
+          - { name: "subtitle", label: "Subtitle", widget: "string" }
+          - { name: "description", label: "Description", widget: "text" }
+          - name: "info"
+            label: "Contact Info Items"
+            widget: "list"
+            fields:
+              - { name: "icon", label: "Icon", widget: "select", options: ["Mail", "Phone", "MapPin", "Clock"] }
+              - { name: "label", label: "Label", widget: "string" }
+              - { name: "value", label: "Value", widget: "string" }
+
+  # Navigation
+  - name: "navigation"
+    label: "Navigation"
+    files:
+      - name: "nav"
+        label: "Navigation Links"
+        file: "src/config/navigation.json"
+        fields:
+          - { name: "logo", label: "Logo Text", widget: "string" }
+          - name: "links"
+            label: "Navigation Links"
+            widget: "list"
+            fields:
+              - { name: "label", label: "Label", widget: "string" }
+              - { name: "href", label: "URL", widget: "string" }

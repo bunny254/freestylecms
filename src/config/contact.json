@@ -1,0 +1,31 @@
+{
+  "title": "Let's Build Your Dream",
+  "subtitle": "Ready to start your project? We'd love to hear from you.",
+  "description": "Whether you have a clear vision or just the seed of an idea, our team is here to guide you through every step of the journey.",
+  "form": {
+    "nameLabel": "Your Name",
+    "emailLabel": "Email Address",
+    "phoneLabel": "Phone Number",
+    "projectTypeLabel": "Project Type",
+    "projectTypeOptions": [
+      "New Home Design",
+      "Renovation",
+      "Extension",
+      "Structural Engineering",
+      "Interior Design",
+      "Other"
+    ],
+    "messageLabel": "Tell Us About Your Project",
+    "submitButton": "Send Message",
+    "successMessage": "Thank you! We'll be in touch within 24 hours."
+  },
+  "info": {
+    "title": "Get in Touch",
+    "items": [
+      { "icon": "Mail", "label": "Email", "value": "hello@kimengineering.com" },
+      { "icon": "Phone", "label": "Phone", "value": "+1 (555) 123-4567" },
+      { "icon": "MapPin", "label": "Office", "value": "123 Design Street, Architecture City, AC 12345" },
+      { "icon": "Clock", "label": "Hours", "value": "Mon - Fri: 9AM - 6PM" }
+    ]
+  }
+}

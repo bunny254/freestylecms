@@ -1,0 +1,15 @@
+{
+  "title": "Garden Pavilion",
+  "category": "Eco-Friendly",
+  "location": "Portland, OR",
+  "description": "Sustainable living at its finest with solar integration, green roof, and organic gardens throughout the property.",
+  "image": "garden-pavilion",
+  "stats": {
+    "sqft": "3,800",
+    "beds": "3",
+    "baths": "4",
+    "year": "2023"
+  },
+  "featured": false,
+  "order": 6
+}

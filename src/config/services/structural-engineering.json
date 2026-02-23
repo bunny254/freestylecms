@@ -1,0 +1,7 @@
+{
+  "title": "Structural Engineering",
+  "icon": "Building2",
+  "description": "Expert structural analysis and engineering to ensure your home is safe, durable, and built to last for generations.",
+  "features": ["Load Analysis", "Foundation Design", "Beam & Column Plans", "Seismic Design"],
+  "order": 2
+}

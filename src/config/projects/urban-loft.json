@@ -1,0 +1,15 @@
+{
+  "title": "Urban Loft House",
+  "category": "Contemporary",
+  "location": "Austin, TX",
+  "description": "Industrial-chic residence in the heart of the city, featuring exposed beams, steel accents, and rooftop terrace.",
+  "image": "urban-loft",
+  "stats": {
+    "sqft": "3,200",
+    "beds": "3",
+    "baths": "3",
+    "year": "2024"
+  },
+  "featured": false,
+  "order": 4
+}

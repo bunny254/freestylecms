@@ -1,0 +1,15 @@
+{
+  "title": "Mountain View Estate",
+  "category": "Rustic Modern",
+  "location": "Aspen, CO",
+  "description": "Alpine-inspired home blending natural materials with modern luxury, featuring dramatic mountain views and ski access.",
+  "image": "mountain-view",
+  "stats": {
+    "sqft": "7,000",
+    "beds": "5",
+    "baths": "6",
+    "year": "2022"
+  },
+  "featured": false,
+  "order": 5
+}

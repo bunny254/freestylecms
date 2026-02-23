@@ -1,0 +1,15 @@
+{
+  "title": "The Horizon Residence",
+  "category": "Modern Villa",
+  "location": "Beverly Hills, CA",
+  "description": "A stunning 5-bedroom modern villa featuring floor-to-ceiling glass walls, infinity pool, and sustainable design elements.",
+  "image": "horizon-residence",
+  "stats": {
+    "sqft": "6,500",
+    "beds": "5",
+    "baths": "6",
+    "year": "2023"
+  },
+  "featured": true,
+  "order": 1
+}

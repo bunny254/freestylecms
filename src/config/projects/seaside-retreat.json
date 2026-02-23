@@ -1,0 +1,15 @@
+{
+  "title": "Seaside Retreat",
+  "category": "Coastal Home",
+  "location": "Malibu, CA",
+  "description": "Beachfront sanctuary with panoramic ocean views, open-concept living, and seamless indoor-outdoor transitions.",
+  "image": "seaside-retreat",
+  "stats": {
+    "sqft": "4,800",
+    "beds": "4",
+    "baths": "5",
+    "year": "2023"
+  },
+  "featured": true,
+  "order": 3
+}

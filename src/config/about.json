@@ -1,0 +1,30 @@
+{
+  "title": "About Kim Engineering",
+  "subtitle": "Passionate about creating spaces that inspire",
+  "description": "Founded in 2015, Kim Engineering has grown from a small design studio to a full-service engineering firm dedicated to transforming how people live. We believe every home should be a reflection of its inhabitants - functional, beautiful, and uniquely personal.",
+  "mission": "To design and engineer exceptional residential spaces that enhance quality of life while respecting the environment and community.",
+  "vision": "To be the most trusted name in residential engineering, known for innovation, integrity, and impeccable craftsmanship.",
+  "values": [
+    { "title": "Innovation", "description": "Pushing boundaries while respecting timeless principles" },
+    { "title": "Integrity", "description": "Transparent processes and honest communication always" },
+    { "title": "Craftsmanship", "description": "Obsessive attention to every detail, every time" },
+    { "title": "Sustainability", "description": "Designing for the future, not just the present" }
+  ],
+  "team": [
+    {
+      "name": "Kim Anderson",
+      "role": "Founder & Lead Engineer",
+      "bio": "15+ years of experience in structural engineering and residential design. MIT graduate and licensed PE."
+    },
+    {
+      "name": "Sarah Chen",
+      "role": "Design Director",
+      "bio": "Award-winning architect specializing in modern residential design. Harvard GSD alumna."
+    },
+    {
+      "name": "Marcus Williams",
+      "role": "Project Manager",
+      "bio": "Expert in bringing complex projects to life on time and within budget."
+    }
+  ]
+}

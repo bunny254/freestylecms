@@ -1,0 +1,7 @@
+{
+  "title": "Interior Design",
+  "icon": "Palette",
+  "description": "Stunning interior spaces that reflect your personality while maximizing comfort, flow, and aesthetic appeal.",
+  "features": ["Material Selection", "Lighting Design", "Furniture Layout", "Color Schemes"],
+  "order": 5
+}
